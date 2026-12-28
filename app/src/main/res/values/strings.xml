@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Tic-Tac-Toe</string>
+    <string name="widget_description">Play Tic-Tac-Toe (2 Players or vs AI) directly on your home screen.</string>
+</resources>

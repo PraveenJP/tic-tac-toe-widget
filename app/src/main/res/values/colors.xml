@@ -1,0 +1,13 @@
+<resources>
+    <color name="widget_bg">#F8FAFC</color>
+    <color name="cell_bg">#FFFFFF</color>
+    <color name="cell_border">#CBD5E1</color>
+    <color name="cell_win_bg">#DCFCE7</color>
+    <color name="cell_win_border">#16A34A</color>
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#64748B</color>
+    <color name="color_x">#2563EB</color>
+    <color name="color_o">#D97706</color>
+    <color name="btn_bg">#2563EB</color>
+    <color name="btn_text">#FFFFFF</color>
+</resources>
